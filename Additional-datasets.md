@@ -1,0 +1,23 @@
+- Openintel (reverse and forward DNS)   
+- ADD bgpkit data to IYP 
+- OONI data has domain to IP mappings
+- list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
+- Anycast prefixes: https://github.com/ut-dacs/Anycast-Census/ and bgp.tools
+- Atlas probes and measurements
+- IXPdb: https://api.ixpdb.net/docs
+- rapid7 reverse dns
+- amazon json
+- https://onestep.net/communities/
+- https://www.telecomramblings.com/network-maps/
+- RIS peers: whois -h riswhois.ripe.net peers
+- AS hegemony
+- Transparency reports: https://transparencyreport.google.com/?hl=en
+    Raw data: https://transparencyreport.google.com/transparencyreport/api/v3/traffic/fraction?start=1607904000000&end=1610582399999&region=DE&product=19
+- Alexa, CIRCL, Umbrella, https://radar.qrator.net/as-rating
+- Government IP ranges: https://github.com/vnglst/OverheidEdits/blob/master/ranges.json
+- delegated/deagregatted/... prefixes
+- add links to wikipedia (using website url)https://ihr.iijlab.net/ihr/en-us/global_report?filter_level=1&last=3&date=2021-04-20
+- add NOG / CERT per country: 
+    - https://en.wikipedia.org/wiki/Internet_network_operators%27_group
+    - https://en.wikipedia.org/wiki/Computer_emergency_response_team
+
