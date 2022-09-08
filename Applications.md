@@ -1,0 +1,15 @@
+# List of potential queries, applications, and studies that could be done with IYP
+
+## Semantic search
+* Ease identification of 'suspicious' BGP updates (e.g. hijack, leaks) by looking at correspondence between ASN/prefixes in delegated files and BGP data. Could use either peeringdb or delegated data to identify sibling ASes. 
+
+## Item similarity
+
+
+## Inconsistency detection
+
+
+## Inference
+
+
+## Others
