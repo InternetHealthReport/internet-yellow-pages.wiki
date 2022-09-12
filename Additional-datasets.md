@@ -1,7 +1,7 @@
 - bgptools: asn tags
 - bgptools: anycast prefixes
 - Openintel (reverse and forward DNS)   
-- ADD bgpkit data to IYP 
+- bgpkit data (as relationship, prefix to AS)
 - OONI data has domain to IP mappings
 - list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
 - Anycast prefixes: https://github.com/ut-dacs/Anycast-Census/ and bgp.tools
