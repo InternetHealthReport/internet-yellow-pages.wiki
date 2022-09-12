@@ -15,3 +15,4 @@
 
 ## Others
 * Place to store and share manual annotations (e.g. types of networks (NREN, VPN provider, DDoS protector))
+* Find the commonality between a list of ASes or prefixes. For example, I find several prefixes for north korea can I find all other prefixes. 
