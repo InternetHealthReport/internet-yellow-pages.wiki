@@ -13,3 +13,4 @@
 
 
 ## Others
+* Place to store and share manual annotations (e.g. types of networks (NREN, VPN provider, DDoS protector))
