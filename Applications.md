@@ -7,6 +7,9 @@
 ## Item similarity
 * Compare personal ASNs to other ASNs (eyeball?). Segregation analysis based on upstream providers? Could also find more personal ASNs if they have specific upstreams.
 
+## Recommendation
+* What are the common peers of my concurrent networks that I am not peering with? (Collaborative Filtering: https://guides.neo4j.com/sandbox/recommendations) 
+
 ## Inconsistency detection
 
 
