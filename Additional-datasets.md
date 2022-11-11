@@ -1,13 +1,12 @@
-- bgptools: asn tags
-- bgptools: anycast prefixes
-- Openintel (reverse and forward DNS)   
-- bgpkit data (as relationship, prefix to AS)
+- bgptools: tags
+- bgptools: prefix to ASN (https://bgp.tools/table.jsonl)
+- bgptools: AS names (https://bgp.tools/asns.csv)
+- Openintel (reverse and forward DNS)
 - OONI data has domain to IP mappings
 - list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
 - Anycast prefixes: https://github.com/ut-dacs/Anycast-Census/ and bgp.tools
 - Atlas probes and measurements
 - IXPdb: https://api.ixpdb.net/docs
-- rapid7 reverse dns
 - amazon json
 - https://onestep.net/communities/
 - https://www.telecomramblings.com/network-maps/
