@@ -1,6 +1,4 @@
-- bgptools: tags
-- bgptools: prefix to ASN (https://bgp.tools/table.jsonl)
-- bgptools: AS names (https://bgp.tools/asns.csv)
+- Cloudflare top location by dns name: https://developers.cloudflare.com/api/operations/radar-dns-get-top-locations-by-dns-queries
 - Openintel (reverse and forward DNS)
 - OONI data has domain to IP mappings
 - list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
