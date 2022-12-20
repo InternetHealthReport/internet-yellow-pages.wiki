@@ -1,7 +1,5 @@
 - IRR
-- delegated
 - Cloudflare top location by dns name: https://developers.cloudflare.com/api/operations/radar-dns-get-top-locations-by-dns-queries, https://developers.cloudflare.com/radar/investigate/dns/
-- Openintel (reverse and forward DNS)
 - OONI data has domain to IP mappings
 - list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
 - Anycast prefixes: https://github.com/ut-dacs/Anycast-Census/ and bgp.tools
