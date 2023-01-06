@@ -9,7 +9,6 @@
 - https://onestep.net/communities/
 - https://www.telecomramblings.com/network-maps/
 - RIS peers: whois -h riswhois.ripe.net peers
-- AS hegemony
 - Transparency reports: https://transparencyreport.google.com/?hl=en
     Raw data: https://transparencyreport.google.com/transparencyreport/api/v3/traffic/fraction?start=1607904000000&end=1610582399999&region=DE&product=19
 - Alexa, CIRCL, Umbrella, https://radar.qrator.net/as-rating
