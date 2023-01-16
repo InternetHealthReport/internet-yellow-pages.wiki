@@ -21,3 +21,9 @@
     - https://en.wikipedia.org/wiki/Computer_emergency_response_team
 - geonames.org
 - https://stats.cybergreen.net
+- Atlas
+- Regulators: start with ARCEP's open data
+- openIPmap
+- dns tags
+- CERT/ NOG per countries
+- mobile prefixes (Japan)
