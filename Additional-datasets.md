@@ -1,3 +1,4 @@
+- IPinfo free database: https://ipinfo.io/products/free-ip-database
 - AS siblings: https://github.com/InetIntel/Improving-Inference-of-Sibling-ASes
 - OONI data has domain to IP mappings
 - list of domains to add in IYP: https://github.com/citizenlab/test-lists/tree/master/lists
