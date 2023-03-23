@@ -1,3 +1,4 @@
+- OpenPhish: https://openphish.com/phishing_database.html
 - IPinfo free database: https://ipinfo.io/products/free-ip-database
 - AS siblings: https://github.com/InetIntel/Improving-Inference-of-Sibling-ASes
 - OONI data has domain to IP mappings
