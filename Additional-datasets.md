@@ -1,6 +1,7 @@
 - CAIDA's BGP2GO
 - CAIDA's ITDK
 - RoVista RoV detection
+- Geofeeds (like Starlinks: https://geoip.starlinkisp.net/feed.csv , these are findable via mechianisms described in geofeed RFC)
 - PCH route server BGP data
 - Crux: top domain names per country based on chrome
 - https://data.censoredplanet.org/raw
